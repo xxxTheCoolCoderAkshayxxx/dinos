@@ -1,0 +1,11 @@
+Model Information:
+* title:	Walking T-Rex (Prehistoric Planet)
+* source:	https://sketchfab.com/3d-models/walking-t-rex-prehistoric-planet-00e8d35a5af74deea63cc6e942173fdc
+* author:	Nobilis (https://sketchfab.com/nobilishornet)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Walking T-Rex (Prehistoric Planet)" (https://sketchfab.com/3d-models/walking-t-rex-prehistoric-planet-00e8d35a5af74deea63cc6e942173fdc) by Nobilis (https://sketchfab.com/nobilishornet) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
